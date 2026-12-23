@@ -6,7 +6,7 @@ The office says it’s enclosed. Did you actually get it? RTI Saathi turns a com
 
 ## Try the pension case
 
-Run the project locally, or build the standalone RTI-Saathi.html with `npm run portable` and open it in Edge or Chrome. No account or API key is needed.
+Open the [live app](https://rti-saathi-eta.vercel.app/), run the project locally, or build the standalone RTI-Saathi.html with `npm run portable` and open it in Edge or Chrome. No account or API key is needed.
 
 1. Choose **Pension stopped** and **Plan my request**. Check the draft records. Choose **Central Railway**, confirm the office and review the letter.
 2. Choose **Use sample receipt**, then **Track this request**. The sample uses fictional data and a clock you can advance.

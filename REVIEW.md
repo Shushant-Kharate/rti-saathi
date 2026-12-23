@@ -38,10 +38,12 @@ Testing the new screens caught three mistakes, all fixed: links to the Act lost 
 - **Model integration** passed with simulated success, service failure and delayed responses. No live Gemini key was used.
 - **Authority matching** used 30 hand-written examples. Of 26 with an expected office, 24 ranked it first and all 26 included it in the top three. Four unrelated prompts returned no suggestion. In two Vashi road cases, Public Works came before the municipal corporation. Either may be relevant depending on road ownership. This small developer-written set cannot establish accuracy on real cases.
 
+- **Live site** at https://rti-saathi-eta.vercel.app/ passed the same Edge cases, signed out, on 23 December 2026.
+
 ## Still open
 
 The directory is limited to 36 authorities. The planner uses templates and cannot reliably split arbitrary requests into individual records. Guided matching works best with English or numbered replies. Whole-refusal detection covers common English wording only. The next-step agent chooses among steps inside one case. It does not contact offices or act while the app is closed. Hindi and Marathi cover the home screen, navigation and stage headings. Detailed forms and printable letters are in English.
 
-The application never files or pays on the user's behalf. Transfers, unusual fee histories, disputed deadlines and current filing requirements need independent verification. Local browser storage is unencrypted. No independent legal review, live model run, public deployment or hackathon submission was performed.
+The application never files or pays on the user's behalf. Transfers, unusual fee histories, disputed deadlines and current filing requirements need independent verification. Local browser storage is unencrypted. No independent legal review or live model run was performed.
 
-Before a public demo, test a live model with fictional data, check the deployed site on physical phones, confirm event instructions and verify the current official sources. The planned extensions are photo-based reply intake, voice intake and sourced directory corrections.
+Before a public demo, test a live model with fictional data, check the live site on physical phones, confirm event instructions and verify the current official sources. The planned extensions are photo-based reply intake, voice intake and sourced directory corrections.
