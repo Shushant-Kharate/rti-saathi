@@ -1,0 +1,7 @@
+node_modules/
+dist/
+RTI-Saathi.html
+.env*
+test-results/
+playwright-report/
+*.log
